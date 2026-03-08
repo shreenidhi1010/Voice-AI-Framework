@@ -1,0 +1,10 @@
+{
+    "transcription": "Hello this is what",
+    "latency_seconds": 2.4004437923431396,
+    "metrics": {
+        "WER": 1.0,
+        "semantic_similarity": 0.5324902534484863,
+        "hallucination_rate": 0
+    },
+    "llm_response": "Hello! How can I assist you today?"
+}
